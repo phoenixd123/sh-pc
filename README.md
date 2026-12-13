@@ -2,7 +2,9 @@
 
 <h1>Silent Hill PC</h1>
 
-<p><b>0.1.0</b> — one launcher for the four games, by <b>phoenixd123</b></p>
+<p><b>0.1.1</b> — one launcher for the four games, by <b>phoenixd123</b></p>
+
+<p><b><a href="https://discord.gg/Wae7g6Tffn">Discord</a></b> — news, ports and help</p>
 
 </div>
 
@@ -54,7 +56,7 @@ The names are compared without case, so `SILENT HILL 4.exe` and `Silent Hill 4.e
 
 ## Getting it running
 
-1. **Download the launcher.** Unpack `sh-pc-launcher-0.1.0-win64.zip` anywhere you like, for example
+1. **Download the launcher.** Unpack `sh-pc-launcher-0.1.1-win64.zip` anywhere you like, for example
    `C:\Games\Silent Hill PC\`. It holds `sh-pc.exe`, `SDL2.dll` and this readme.
 2. **Point each game at its folder.** Choose the row, press **F**, and pick the folder that holds the game's
    `.exe`. Or drop the folder on the window: the launcher works out which game it is by the executable inside.
@@ -111,6 +113,11 @@ Three variables exist for those runs: `SHPC_KEYS="1:Return,3:Escape"` scripts ke
 folder, and `SHPC_SHOT=<file.bmp>` writes the screen after half a second. A scripted run keeps the window hidden
 unless `SHPC_SHOW=1` is set. `SHPC_LOG=1` writes `sh-pc.log`.
 
+## Community
+
+The Discord is where the ports are announced and where help is: **[discord.gg/Wae7g6Tffn](https://discord.gg/Wae7g6Tffn)**.
+A bug report with the `sh-pc.log` (set `SHPC_LOG=1`) is the quickest way to get one fixed.
+
 ## What is next
 
 - **Silent Hill and Silent Hill 2 do not have a port in this project yet.** Their rows start the copy that is in
@@ -127,6 +134,8 @@ This launcher is by **phoenixd123** (@phoenixdobsonyc on Instagram). It stands o
 - **[SDL2](https://libsdl.org)**, the window, the renderer and the folder drop.
 - **[sh3-pc](https://github.com/phoenixd123/sh3-pc)** and **[sh4-pc](https://github.com/phoenixd123/sh4-pc)**, the
   ports the last two rows start, and the launcher font atlas, which comes from sh3-pc.
+
+The community is on Discord: **[discord.gg/Wae7g6Tffn](https://discord.gg/Wae7g6Tffn)**.
 
 ## Legal
 

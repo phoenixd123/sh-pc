@@ -6,7 +6,7 @@ if(NOT CMAKE_BUILD_TYPE)
 endif()
 
 set(PORT_AUTHOR "phoenixd123" CACHE STRING "Name shown in the launcher's footer")
-set(PORT_VERSION "0.1.0" CACHE STRING "Version shown on the Updates screen and compared with the release tag")
+set(PORT_VERSION "0.1.1" CACHE STRING "Version this build is")
 
 # The font atlas is .incbin'd, so it has to be there when main.c is compiled.
 file(SHA1 ${CMAKE_SOURCE_DIR}/assets/font.bmp FONT_SHA1)

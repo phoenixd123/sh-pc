@@ -1,8 +1,10 @@
 # Silent Hill PC on Windows
 
-**Silent Hill PC 0.1.0** — one launcher for Silent Hill 1, 2, 3 and 4. By phoenixd123.
+**Silent Hill PC 0.1.1** — one launcher for Silent Hill 1, 2, 3 and 4. By phoenixd123.
 
 This folder is the launcher only. No game files are in it.
+
+**Discord: https://discord.gg/Wae7g6Tffn** — news, ports and help. The launcher's footer links it too.
 
 ## Start it
 

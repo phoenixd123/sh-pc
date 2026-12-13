@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 — the launcher has a Discord
+
+- The launcher's footer links the Discord: `discord.gg/Wae7g6Tffn`, where news, ports and help are. The readme
+  says the same.
+
 ## 0.1.0 — the first release
 
 One launcher for Silent Hill 1, 2, 3 and 4.

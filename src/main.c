@@ -21,7 +21,11 @@
 #define PORT_AUTHOR "phoenixd123"
 #endif
 #ifndef PORT_VERSION
-#define PORT_VERSION "0.1.0"
+#define PORT_VERSION "0.1.1"
+#endif
+
+#ifndef DISCORD
+#define DISCORD "DISCORD  discord.gg/Wae7g6Tffn"
 #endif
 #ifndef SRC_DIR
 #define SRC_DIR "."
@@ -441,6 +445,7 @@ static void draw(void) {
          "drop a game folder on this window");
     text(84, 704, 13, 0xFF5A616Bu, PORT_AUTHOR);
     text(660, 704, 13, 0xFF5A616Bu, "no game files are included");
+    text(1196 - text_w(13, DISCORD), 704, 13, 0xFF46579Au, DISCORD);
 }
 
 /* ---- main ---- */

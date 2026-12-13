@@ -35,6 +35,11 @@ Hill 3 and Silent Hill 4 still run their own ports — the launcher starts them.
 your own copy of the game from the folder you point at, and when those ports exist, their executable name goes at
 the front of the row and the launcher starts them the same way.
 
+## Discord
+
+News, the next ports and help with a setup are in the Discord: **[discord.gg/Wae7g6Tffn](https://discord.gg/Wae7g6Tffn)**.
+The launcher's footer links it too.
+
 ## Download
 
 The Windows launcher is a zip with `sh-pc.exe`, `SDL2.dll` and a readme. Unpack it anywhere, drop a game folder on
